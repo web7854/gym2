@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ELITE GYM | Train Smarter</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+/* ================= BASE ================= */
+*{margin:0;padding:0;box-sizing:border-box}
+body{
+  font-family:Inter, sans-serif;
+  background:#0d0f12;
+  color:#fff;
+}
+a{text-decoration:none;color:inherit}
+.container{width:90%;max-width:1200px;margin:auto}
+.btn{
+  padding:14px 28px;
+  border-radius:8px;
+  font-weight:600;
+  transition:.3s;
+  cursor:pointer;
+}
+.btn-primary{
+  background:#00ff88;
+  color:#000;
+}
+.btn-primary:hover{
+  box-shadow:0 0 25px #00ff88;
+  transform:translateY(-2px);
+}
+.btn-outline{
+  border:1px solid #00ff88;
+  color:#00ff88;
+}
+.btn-outline:hover{
+  background:#00ff88;
+  color:#000;
+}
+
+/* ================= HERO ================= */
+.hero{
+  height:100vh;
+  background:
+    linear-gradient(rgba(0,0,0,.7),rgba(0,0,0,.9)),
+    url("https://images.unsplash.com/photo-1599058917212-d750089bc07e") center/cover;
+  display:flex;
+  align-items:center;
+}
+.hero h1{
+  font-size:3.5rem;
+  margin-bottom:20px;
+  animation:fadeUp 1.2s ease;
+}
+.hero p{
+  color:#bdbdbd;
+  max-width:500px;
+  margin-bottom:35px;
+}
+.hero-actions{display:flex;gap:15px}
+
+/* ================= SECTIONS ================= */
+section{padding:90px 0}
+.section-title{text-align:center;margin-bottom:60px}
+.section-title h2{font-size:2.4rem}
+
+/* ================= PROGRAMS ================= */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:30px;
+}
+.card{
+  background:#13161b;
+  padding:35px;
+  border-radius:14px;
+  transition:.3s;
+}
+.card:hover{
+  transform:translateY(-10px);
+  box-shadow:0 0 35px rgba(0,255,136,.15);
+}
+.card h3{margin-bottom:10px}
+.card p{color:#aaa}
+
+/* ================= MEMBERSHIPS ================= */
+.price{
+  font-size:2.5rem;
+  color:#00ff88;
+  margin:15px 0;
+}
+.card ul{
+  list-style:none;
+  margin:20px 0 30px;
+}
+.card ul li{margin:10px 0;color:#aaa}
+
+/* ================= TESTIMONIALS ================= */
+.slider{
+  display:flex;
+  gap:25px;
+  overflow-x:auto;
+  scroll-snap-type:x mandatory;
+}
+.testimonial{
+  min-width:320px;
+  scroll-snap-align:start;
+  background:#13161b;
+  padding:30px;
+  border-radius:12px;
+}
+
+/* ================= SCHEDULE ================= */
+.schedule{
+  background:#13161b;
+  padding:40px;
+  border-radius:16px;
+}
+.schedule table{
+  width:100%;
+  border-collapse:collapse;
+}
+.schedule th,.schedule td{
+  padding:16px;
+  border-bottom:1px solid #222;
+}
+
+/* ================= DASHBOARD PREVIEW ================= */
+.dashboard{
+  display:grid;
+  grid-template-columns:240px 1fr;
+  min-height:80vh;
+  border-radius:18px;
+  overflow:hidden;
+}
+.sidebar{
+  background:#0b0d10;
+  padding:30px;
+}
+.sidebar h3{margin-bottom:30px}
+.sidebar a{
+  display:block;
+  margin:18px 0;
+  color:#aaa;
+}
+.main{
+  padding:40px;
+  background:#101318;
+}
+.stats{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+  gap:20px;
+}
+.stat{
+  background:#13161b;
+  padding:25px;
+  border-radius:14px;
+}
+
+/* ================= ANIMATION ================= */
+@keyframes fadeUp{
+  from{opacity:0;transform:translateY(40px)}
+  to{opacity:1;transform:translateY(0)}
+}
+
+/* ================= MOBILE ================= */
+@media(max-width:768px){
+  .hero h1{font-size:2.4rem}
+  .dashboard{grid-template-columns:1fr}
+  .sidebar{display:none}
+}
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="container">
+    <h1>Train Smarter.<br>Become Elite.</h1>
+    <p>High-performance training, professional coaching, and a system built to get results.</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary">Join Now</a>
+      <a class="btn btn-outline">Free Trial</a>
+      <a href="login.html" class="btn btn-primary">Login</a>
+    </div>
+  </div>
+</section>
+
+<!-- PROGRAMS -->
+<section>
+  <div class="container">
+    <div class="section-title"><h2>Our Programs</h2></div>
+    <div class="grid">
+      <div class="card"><h3>Strength</h3><p>Build power and muscle with structured training.</p></div>
+      <div class="card"><h3>HIIT</h3><p>Burn fat and improve endurance fast.</p></div>
+      <div class="card"><h3>Personal Coaching</h3><p>Custom plans and 1-on-1 accountability.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- MEMBERSHIPS -->
+<section>
+  <div class="container">
+    <div class="section-title"><h2>Membership Plans</h2></div>
+    <div class="grid">
+      <div class="card">
+        <h3>Basic</h3>
+        <div class="price">$39/mo</div>
+        <ul><li>Gym Access</li><li>Group Classes</li></ul>
+        <a class="btn btn-outline">Start</a>
+      </div>
+      <div class="card">
+        <h3>Premium</h3>
+        <div class="price">$69/mo</div>
+        <ul><li>Unlimited Classes</li><li>Programs</li></ul>
+        <a class="btn btn-primary">Most Popular</a>
+      </div>
+      <div class="card">
+        <h3>Elite Coaching</h3>
+        <div class="price">$129/mo</div>
+        <ul><li>1-on-1 Coaching</li><li>Nutrition Plan</li></ul>
+        <a class="btn btn-outline">Apply</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section>
+  <div class="container">
+    <div class="section-title"><h2>Results</h2></div>
+    <div class="slider">
+      <div class="testimonial">“Best gym I’ve trained at.”</div>
+      <div class="testimonial">“Lost 25lbs in 4 months.”</div>
+      <div class="testimonial">“Professional coaches and real systems.”</div>
+    </div>
+  </div>
+</section>
+
+<!-- SCHEDULE -->
+<section>
+  <div class="container">
+    <div class="section-title"><h2>Weekly Schedule</h2></div>
+    <div class="schedule">
+      <table>
+        <tr><th>Day</th><th>Class</th><th>Time</th><th></th></tr>
+        <tr><td>Mon</td><td>HIIT</td><td>6:00 PM</td><td><button class="btn btn-primary">Book</button></td></tr>
+        <tr><td>Wed</td><td>Strength</td><td>7:00 PM</td><td><button class="btn btn-primary">Book</button></td></tr>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- DASHBOARD PREVIEW -->
+<section>
+  <div class="container">
+    <div class="section-title"><h2>Member Dashboard</h2></div>
+    <div class="dashboard">
+      <div class="sidebar">
+        <h3>Member</h3>
+        <a>Dashboard</a>
+        <a>My Plan</a>
+        <a>Bookings</a>
+        <a>Payments</a>
+      </div>
+      <div class="main">
+        <div class="stats">
+          <div class="stat">Active Plan: Premium</div>
+          <div class="stat">Next Class: Today</div>
+          <div class="stat">Status: Active</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</body>
+<footer style="padding:40px;text-align:center;color:#777">
+© 2026 IronCore Fitness. All rights reserved.
+</footer>
+</html>
